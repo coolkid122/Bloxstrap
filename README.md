@@ -7,5 +7,5 @@ getgenv().autosetup = {
     path = 'Bloxstrap', -- doesnt work rn
     setup = true -- init after installation
 }
-loadstring(game:HttpGet("https://raw.githubusercontent.com/coolkid122/Bloxstrap/master/Initiate.lua", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Luckyx999/Bloxstrap/master/Initiate.lua", true))()
 ```
